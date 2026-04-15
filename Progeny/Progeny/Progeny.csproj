@@ -1,0 +1,431 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5A0F38C2-1D6D-4F57-9913-EFE9EDB8A52A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Progeny</RootNamespace>
+    <AssemblyName>Progeny</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>
+    </StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>physical-therapy.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="ADODB, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="DevExpress.Charts.v11.2.Core, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v11.2.Core, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v11.2.Core, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v11.2.Core, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="Inventory Billing System">
+      <HintPath>..\..\Backup\InventoryBilling Project\Inventory Billing System\bin\Debug\Inventory Billing System.exe</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.SqlServer.ConnectionInfo, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.SqlServer.ConnectionInfoExtended, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.SqlServer.Management.Sdk.Sfc, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.SqlServer.Smo, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.SqlServer.SmoExtended, Version=10.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web">
+      <HintPath>C:\Program Files\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="UIAutomationTypes" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CatGrowthMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CatGrowthMaster.Designer.cs">
+      <DependentUpon>CatGrowthMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmInvoiceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmInvoiceDialog.Designer.cs">
+      <DependentUpon>frmInvoiceDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmChargePatientIInd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmChargePatientIInd.Designer.cs">
+      <DependentUpon>frmChargePatientIInd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmhistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmhistory.Designer.cs">
+      <DependentUpon>frmhistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmConfiguration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmConfiguration.Designer.cs">
+      <DependentUpon>frmConfiguration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmhostorycodes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmhostorycodes.Designer.cs">
+      <DependentUpon>frmhostorycodes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRestoredatabase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRestoredatabase.Designer.cs">
+      <DependentUpon>frmRestoredatabase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmbackupdatabase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmbackupdatabase.Designer.cs">
+      <DependentUpon>frmbackupdatabase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmChangepwd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmChangepwd.Designer.cs">
+      <DependentUpon>frmChangepwd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmChargePatient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmChargePatient.Designer.cs">
+      <DependentUpon>frmChargePatient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CityMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CityMaster.Designer.cs">
+      <DependentUpon>CityMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmcalender.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmcalender.Designer.cs">
+      <DependentUpon>frmcalender.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmConversionScale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmConversionScale.Designer.cs">
+      <DependentUpon>frmConversionScale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmholiday.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmholiday.Designer.cs">
+      <DependentUpon>frmholiday.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLgin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLgin.Designer.cs">
+      <DependentUpon>frmLgin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmprefix.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmprefix.Designer.cs">
+      <DependentUpon>frmprefix.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRights.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRights.Designer.cs">
+      <DependentUpon>frmRights.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRole.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRole.Designer.cs">
+      <DependentUpon>frmRole.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmthermometer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmthermometer.Designer.cs">
+      <DependentUpon>frmthermometer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Investigation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Investigation.Designer.cs">
+      <DependentUpon>Investigation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagementObjectSearcher.cs" />
+    <Compile Include="MCategoryGrowth.xaml.cs">
+      <DependentUpon>MCategoryGrowth.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="MCity1.xaml.cs">
+      <DependentUpon>MCity1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ModConnection.cs" />
+    <Compile Include="Model\TherapyDetailAdd.cs" />
+    <Compile Include="Modvar.cs" />
+    <Compile Include="NewPatient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewPatient.Designer.cs">
+      <DependentUpon>NewPatient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewUser.Designer.cs">
+      <DependentUpon>NewUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRegPatient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRegPatient.Designer.cs">
+      <DependentUpon>frmRegPatient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RefDoctorMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RefDoctorMaster.Designer.cs">
+      <DependentUpon>RefDoctorMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptInvoice.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptInvoice.Designer.cs">
+      <DependentUpon>rptInvoice.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="CatGrowthMaster.resx">
+      <DependentUpon>CatGrowthMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmInvoiceDialog.resx">
+      <DependentUpon>frmInvoiceDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmChargePatientIInd.resx">
+      <DependentUpon>frmChargePatientIInd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmhistory.resx">
+      <DependentUpon>frmhistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmConfiguration.resx">
+      <DependentUpon>frmConfiguration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmhostorycodes.resx">
+      <DependentUpon>frmhostorycodes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRestoredatabase.resx">
+      <DependentUpon>frmRestoredatabase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmbackupdatabase.resx">
+      <DependentUpon>frmbackupdatabase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmChangepwd.resx">
+      <DependentUpon>frmChangepwd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmChargePatient.resx">
+      <DependentUpon>frmChargePatient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CityMaster.resx">
+      <DependentUpon>CityMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmcalender.resx">
+      <DependentUpon>frmcalender.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmConversionScale.resx">
+      <DependentUpon>frmConversionScale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmholiday.resx">
+      <DependentUpon>frmholiday.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLgin.resx">
+      <DependentUpon>frmLgin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmprefix.resx">
+      <DependentUpon>frmprefix.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRights.resx">
+      <DependentUpon>frmRights.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRole.resx">
+      <DependentUpon>frmRole.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmthermometer.resx">
+      <DependentUpon>frmthermometer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Investigation.resx">
+      <DependentUpon>Investigation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewPatient.resx">
+      <DependentUpon>NewPatient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewUser.resx">
+      <DependentUpon>NewUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRegPatient.resx">
+      <DependentUpon>frmRegPatient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="RefDoctorMaster.resx">
+      <DependentUpon>RefDoctorMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptInvoice.resx">
+      <DependentUpon>rptInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App.Config" />
+    <None Include="Properties\DataSources\Progeny.Model.TherapyDetailAdd.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="MCategoryGrowth.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="MCity1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="physical-therapy.ico" />
+    <None Include="Resources\Image1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

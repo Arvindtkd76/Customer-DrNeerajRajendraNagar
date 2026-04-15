@@ -1,0 +1,586 @@
+F:\Progeny\Progeny\bin\Debug\Progeny.exe
+F:\Progeny\Progeny\bin\Debug\Progeny.pdb
+F:\Progeny\Progeny\obj\x86\Debug\ResolveAssemblyReference.cache
+F:\Progeny\Progeny\obj\x86\Debug\GenerateResource.read.1.tlog
+F:\Progeny\Progeny\obj\x86\Debug\GenerateResource.write.1.tlog
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+F:\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+F:\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+F:\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+F:\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+F:\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+F:\Progeny\Progeny\bin\Debug\Inventory Billing System.pdb
+F:\Progeny\Progeny\bin\Debug\Inventory Billing System.xml
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.Milestones.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.Diagnosis.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.DrugsAndBrands.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmvaccines.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagRelated.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmfinding.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmsymptoms.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVisitDay.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmNewVisit.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmTodoTask.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmselectedvisit.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmdiet.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmmanagement.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmprescription.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmCaseHistory.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+F:\Progeny\Progeny\bin\Debug\Inventory Billing System.exe
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccSchedule.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccScheduleDate.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccGiven.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmPatientConsult.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmpatientquery.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargeDateWise.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindgirls.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindboys.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmbirthday.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccRegister.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmstaticalanalysis.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+F:\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagnosisInPeriod.resources
+H:\New folder\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+H:\New folder\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.csprojResolveAssemblyReference.cache
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagnosisInPeriod.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmstaticalanalysis.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccRegister.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmbirthday.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindboys.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindgirls.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargeDateWise.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmPatientConsult.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmpatientquery.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccGiven.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccScheduleDate.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccSchedule.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmCaseHistory.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmmanagement.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagRelated.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.Diagnosis.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.DrugsAndBrands.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmdiet.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmNewVisit.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmprescription.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmselectedvisit.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmTodoTask.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmVisitDay.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmsymptoms.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmvaccines.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmfinding.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.Milestones.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+C:\Users\arvind\Desktop\arvind kumar\Progeny\Progeny\obj\x86\Debug\Progeny.csproj.GenerateResource.Cache
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagnosisInPeriod.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmstaticalanalysis.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccRegister.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmbirthday.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindboys.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindgirls.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargeDateWise.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmPatientConsult.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmpatientquery.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccGiven.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccScheduleDate.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccSchedule.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmCaseHistory.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmmanagement.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagRelated.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Diagnosis.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.DrugsAndBrands.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmdiet.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmNewVisit.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmprescription.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmselectedvisit.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmTodoTask.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVisitDay.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmsymptoms.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmvaccines.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmfinding.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Milestones.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+D:\Doctor App\Progeny\Progeny\bin\Debug\Progeny.exe
+D:\Doctor App\Progeny\Progeny\bin\Debug\Progeny.pdb
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\Doctor App\Progeny\Progeny\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\Doctor App\Progeny\Progeny\bin\Debug\Progeny.exe.config
+C:\backup d drive\Doctor App\Progeny\Progeny\bin\Debug\Progeny.exe.config
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+C:\backup d drive\Doctor App\Progeny\Progeny\bin\Debug\Progeny.exe
+C:\backup d drive\Doctor App\Progeny\Progeny\bin\Debug\Progeny.pdb
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagnosisInPeriod.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmstaticalanalysis.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccRegister.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmbirthday.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindboys.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindgirls.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargeDateWise.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmPatientConsult.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmpatientquery.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccGiven.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccScheduleDate.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccSchedule.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmCaseHistory.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmmanagement.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagRelated.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Diagnosis.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.DrugsAndBrands.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmdiet.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmNewVisit.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmprescription.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmselectedvisit.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmTodoTask.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVisitDay.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmsymptoms.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmvaccines.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmfinding.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Milestones.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\backup d drive\Doctor App\Progeny\Progeny\bin\Debug\Progeny.exe.config
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+D:\backup d drive\Doctor App\Progeny\Progeny\bin\Debug\Progeny.exe
+D:\backup d drive\Doctor App\Progeny\Progeny\bin\Debug\Progeny.pdb
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.csprojResolveAssemblyReference.cache
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagnosisInPeriod.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmstaticalanalysis.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccRegister.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmbirthday.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindboys.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindgirls.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargeDateWise.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmPatientConsult.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmpatientquery.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccGiven.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccScheduleDate.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccSchedule.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmCaseHistory.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmmanagement.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagRelated.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Diagnosis.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.DrugsAndBrands.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmdiet.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmNewVisit.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmprescription.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmselectedvisit.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmTodoTask.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmVisitDay.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmsymptoms.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmvaccines.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmfinding.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Milestones.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+D:\backup d drive\Doctor App\Progeny\Progeny\obj\x86\Debug\Progeny.csproj.GenerateResource.Cache
+D:\Progeny\Progeny\bin\Debug\Progeny.exe.config
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+D:\Progeny\Progeny\bin\Debug\Progeny.exe
+D:\Progeny\Progeny\bin\Debug\Progeny.pdb
+D:\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+D:\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+D:\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+D:\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+D:\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagnosisInPeriod.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmstaticalanalysis.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccRegister.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmbirthday.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindboys.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindgirls.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargeDateWise.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmPatientConsult.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmpatientquery.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccGiven.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccScheduleDate.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccSchedule.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmCaseHistory.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmmanagement.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagRelated.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.Diagnosis.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.DrugsAndBrands.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmdiet.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmNewVisit.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmprescription.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmselectedvisit.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmTodoTask.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVisitDay.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmsymptoms.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmvaccines.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmfinding.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.Milestones.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.csproj.GenerateResource.Cache
+C:\Progeny\Progeny\bin\Debug\Progeny.exe.config
+C:\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+C:\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+D:\Progeny\Progeny\obj\x86\Debug\Progeny.csprojResolveAssemblyReference.cache
+E:\Progeny\Progeny\bin\Debug\Progeny.exe.config
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+E:\Progeny\Progeny\bin\Debug\Progeny.exe
+E:\Progeny\Progeny\bin\Debug\Progeny.pdb
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.csprojResolveAssemblyReference.cache
+E:\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+E:\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+E:\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+E:\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+E:\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagnosisInPeriod.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmstaticalanalysis.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccRegister.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmbirthday.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindboys.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmfindgirls.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargeDateWise.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmPatientConsult.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmpatientquery.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccGiven.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccScheduleDate.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVaccSchedule.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmCaseHistory.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmmanagement.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmDiagRelated.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.Diagnosis.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.DrugsAndBrands.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmdiet.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmNewVisit.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmprescription.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmselectedvisit.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmTodoTask.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmVisitDay.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmsymptoms.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmvaccines.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmfinding.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.Milestones.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+E:\Progeny\Progeny\obj\x86\Debug\Progeny.csproj.GenerateResource.Cache
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\bin\Debug\Progeny.exe.config
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\bin\Debug\Progeny.exe
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\bin\Debug\Progeny.pdb
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.csproj.GenerateResource.Cache
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.Report.rptInvoice.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmInvoiceDialog.resources
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny_Content.g.cs
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.exe.licenses
+E:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.csprojResolveAssemblyReference.cache
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\bin\Debug\Progeny.exe.config
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\bin\Debug\Progeny.exe
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\bin\Debug\Progeny.pdb
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny_Content.g.cs
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmInvoiceDialog.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.Report.rptInvoice.resources
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.csproj.GenerateResource.Cache
+D:\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.csprojResolveAssemblyReference.cache
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\bin\Debug\Progeny.exe.config
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.exe
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.pdb
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\bin\Debug\Progeny.exe
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\bin\Debug\Progeny.pdb
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.csprojResolveAssemblyReference.cache
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.baml
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCity1.baml
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCategoryGrowth.g.cs
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\MCity1.g.cs
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny_Content.g.cs
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny_MarkupCompile.cache
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.g.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.CatGrowthMaster.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmInvoiceDialog.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatientIInd.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmhistory.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmConfiguration.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmhostorycodes.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRestoredatabase.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmbackupdatabase.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmChangepwd.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmChargePatient.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.CityMaster.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmcalender.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmConversionScale.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmholiday.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmLgin.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmMain.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmprefix.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRights.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRole.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmthermometer.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.Investigation.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.NewPatient.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.NewUser.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.frmRegPatient.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.Properties.Resources.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.RefDoctorMaster.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.Report.rptInvoice.resources
+D:\New folderDDrive\CustomerRajendraNagarDrNeeraj\Progeny\Progeny\obj\x86\Debug\Progeny.csproj.GenerateResource.Cache

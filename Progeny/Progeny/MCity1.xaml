@@ -1,0 +1,32 @@
+﻿<Window x:Class="Progeny.MCity"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="" Height="602" Width="653" Loaded="Window_Loaded" WindowStartupLocation="CenterScreen" WindowStyle="None" Background="Cornsilk">
+    <Grid Height="610" Width="640">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="10*" />
+            <ColumnDefinition Width="50*" />
+            <ColumnDefinition Width="18*" />
+            <ColumnDefinition Width="38*" />
+            <ColumnDefinition Width="327*" />
+            <ColumnDefinition Width="197*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="42*" />
+            <RowDefinition Height="535*" />
+            <RowDefinition Height="33*" />
+        </Grid.RowDefinitions>
+        <Grid.Background>
+            <LinearGradientBrush EndPoint="1,0.5" StartPoint="0,0.5">
+                <GradientStop Color="#FF90979A" Offset="0" />
+                <GradientStop Color="Silver" Offset="0" />
+                <GradientStop Color="#4269D254" Offset="1" />
+            </LinearGradientBrush>
+        </Grid.Background>
+        <Button Content="Close" Grid.Row="1" Height="23" HorizontalAlignment="Left" Margin="142,0,0,401" Name="Close" VerticalAlignment="Bottom" Width="75" Click="Close_Click" Grid.Column="4" />
+        <Button Content="Cancel" Grid.Row="1" Height="23" HorizontalAlignment="Right" Margin="0,113,13,0" Name="Cancel" VerticalAlignment="Top" Width="75" Click="Cancel_Click" Grid.Column="4" />
+        <Label Content="City Name" Height="28" HorizontalAlignment="Left" Margin="7,19,0,0" Name="label1" VerticalAlignment="Top" Grid.Column="2" Grid.ColumnSpan="3" Grid.RowSpan="2" />
+        <Button Content="Save" Grid.Row="1" Height="23" HorizontalAlignment="Left" Margin="40,0,0,401" Name="cmdsave" VerticalAlignment="Bottom" Width="75" Click="cmdsave_Click" Grid.Column="4" />
+        <TextBox Grid.Column="4" Height="23" HorizontalAlignment="Left" Margin="40,19,0,0" Name="textBox1" VerticalAlignment="Top" Width="253" MaxLength="25" IsReadOnly="False" IsEnabled="True" TextWrapping="Wrap" />
+    </Grid>
+</Window>
